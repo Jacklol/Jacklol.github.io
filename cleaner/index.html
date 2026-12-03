@@ -3,37 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help with Cleaner for iPhone, photo library permissions, calendar cleanup and subscriptions.">
+  <meta name="theme-color" content="#f9faf7">
+  <title>Cleaner Kit for iPhone · Cleanap Storage</title>
+  <meta name="description" content="Cleaner Kit helps you review similar photos, sort screenshots and large videos, clean up your calendar and check your connection on iPhone.">
   <link rel="canonical" href="https://earnatlas.site/cleaner/">
   <link rel="icon" href="./icon.png" type="image/png">
   <link rel="stylesheet" href="./styles.css">
-  <title>Cleaner Support</title>
+  <link rel="stylesheet" href="./landing.css">
 </head>
 <body>
-  <div class="wrap">
-    <nav aria-label="Cleaner">
-      <a class="brand" href="./"><img width="42" height="42" src="./icon.png" alt="">Cleaner</a>
-      <div class="links">
-        <a href="./" aria-current="page">Support</a>
-        <a href="./privacy/">Privacy</a>
-        <a href="./terms/">Terms</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="./" aria-label="Cleaner Kit home"><img src="./icon.png" width="36" height="36" alt="">Cleaner Kit</a>
+    <nav aria-label="Main navigation"><a href="./#inside">The app</a><a href="./support/">Support</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">Keep the photos<br><em>you love.</em></h1>
+        <p>Find similar shots, sort through screenshots and review large videos. Cleaner Kit helps you decide what stays on your iPhone.</p>
+        <a class="button" href="#inside">Explore the app <span aria-hidden="true">↓</span></a>
       </div>
-    </nav>
-    <main>
-      <header><h1>Cleaner Support</h1>
-      <p>Get help reviewing photos, videos and calendar events on your iPhone.</p></header>
-      <section><h2>Why are some photos or videos missing?</h2>
-      <p>Open Media access in Cleaner’s settings to see what the app can scan. With limited access, only the items you share are available. If an original is stored in iCloud, open it in Photos and allow it to download. Then return to Cleaner and choose Scan again.</p></section>
-      <section><h2>What happens when I remove something?</h2>
-      <p>Open the removal review and tap <strong>Keep</strong> beside any photo or video you want to save. The file leaves the list and the total updates. If you keep every file, tap Close to return to your library.</p>
-      <p>Before asking your device to delete files, Cleaner checks your selection again. It skips files added to Favorites since you selected them. When you select exact duplicates and leave a copy to keep, Cleaner skips the selected copies if it can no longer find an unchanged copy to keep. The review shows why files were skipped.</p>
-      <p>Photos and videos deleted from an iCloud Photos library can also disappear from your other devices. You can usually recover them from Recently Deleted in Photos for 30 days. <a href="https://support.apple.com/en-us/104967">Apple’s photo recovery guide</a></p>
-      <p>In Event Calendar you can review individual events in writable calendars. Repeating events and read-only calendars are shown for reference. Changes to a synced calendar may appear on other devices.</p></section>
-      <section><h2>How do I restore or manage a subscription?</h2>
-      <p>Use the Apple Account that made the purchase, then open Settings in Cleaner and tap Restore purchases. To check a renewal date or cancel a plan, open <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>.</p></section>
-      <section><h2>Contact support</h2><p>Email Ina App LTD at <a href="mailto:allienjayproject@gmail.com?subject=Cleaner%20support">allienjayproject@gmail.com</a>. Include your iOS version, Cleaner version and the steps that led to the issue. We can usually investigate without a copy of your photos or calendar entries.</p></section>
-    </main>
-    <footer>Ina App LTD · Cleaner for iPhone</footer>
-  </div>
+      <div class="studio">
+        <div class="prints" aria-hidden="true"><div class="print rear"></div><div class="print front"><img src="./images/cove.webp" alt="" width="420" height="375"></div></div>
+        <img class="phone hero-phone" src="./images/swipe.webp" width="549" height="1191" fetchpriority="high" alt="Cleaner Kit’s Swipe screen with a beach photo and the Trash and Keep controls.">
+      </div>
+    </section>
+    <section class="inside wrap" id="inside" aria-labelledby="inside-title">
+      <h2 id="inside-title">Inside Cleaner Kit</h2>
+      <div class="features">
+        <article class="feature"><div class="shot library-shot"><img class="phone" src="./images/home.webp" width="549" height="1191" loading="lazy" alt="The Cleaner dashboard showing phone storage, Quick Clean and similar photos."></div>
+          <div class="caption"><h3>Review your library</h3><p>See similar photos, screenshots and videos in one place. Quick Clean brings suggested items together for a final review.</p></div>
+        </article>
+        <article class="feature"><div class="shot similar-shot"><img class="phone" src="./images/similar.webp" width="549" height="1191" loading="lazy" alt="Similar beach photos grouped together for comparison."></div>
+          <div class="caption"><h3>Pick your keepers</h3><p>Compare similar shots side by side, or open Swipe to work through one month. Swipe right to keep a photo and left to send it to your review queue.</p></div>
+        </article>
+        <article class="feature"><div class="shot speed-shot"><img class="phone" src="./images/speed.webp" width="549" height="1191" loading="lazy" alt="The Speed Test screen with download, upload, ping and jitter measurements."></div>
+          <div class="caption"><h3>Check your connection</h3><p>Run a speed test over Wi-Fi or mobile data to see download speed, upload speed, latency and jitter.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="help wrap" id="help" aria-labelledby="help-title">
+      <div><h2 id="help-title">A little help?</h2><p>Questions about Cleaner Kit for iPhone.</p><a class="text-link" href="./support/">Visit support <span aria-hidden="true">→</span></a></div>
+      <div class="faqs">
+        <details><summary>When are my photos deleted?</summary><p>Swiping left adds a photo to a review queue. Open the queue, keep anything you want to save, then confirm removal on your iPhone.</p></details>
+        <details><summary>Can I clean up my calendar?</summary><p>Open Event Calendar in Cleaner Kit and grant calendar access. Select the individual events you want to remove from a writable calendar, then review and confirm.</p></details>
+        <details><summary>How do I restore my subscription?</summary><p>Sign in with the Apple Account used for the purchase, then open Settings in Cleaner Kit and tap Restore purchases.</p></details>
+        <details><summary>How can I get in touch?</summary><p>Email <a href="mailto:allienjayproject@gmail.com?subject=Cleaner%20Kit%20support">allienjayproject@gmail.com</a>. Include your iOS version and what happened so we can help.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <div><a class="brand" href="./"><img src="./icon.png" width="27" height="27" alt="">Cleaner Kit</a><p>Ina App LTD · Cleaner Kit for iPhone</p></div>
+    <nav aria-label="Footer navigation"><a href="./support/">Support</a><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Use</a></nav>
+  </footer>
 </body>
 </html>
